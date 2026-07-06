@@ -10,11 +10,14 @@ results exactly.
 import json
 
 import joblib
+from pathlib import Path
 import matplotlib.pyplot as plt
 import pandas as pd
 import shap
 import streamlit as st
 import xgboost as xgb
+
+APP_DIR = Path(__file__).parent
 
 # Page config
 st.set_page_config(
@@ -32,22 +35,22 @@ def load_pipeline():
     than one combined pickled Pipeline.
     """
     
-    preprocessor = joblib.load("preprocessor.joblib")
+    preprocessor = joblib.load(APP_DIR / "preprocessor.joblib")
     model = xgb.XGBClassifier()
-    model.load_model("xgb_model.json")
+    model.load_model(str(APP_DIR / "xgb_model.json"))
     return preprocessor, model
 
 
 @st.cache_data
 def load_schema():
-    with open("input_schema.json") as f:
+    with open(APP_DIR / "input_schema.json") as f:
         return json.load(f)
 
 
 @st.cache_data
 def load_metrics():
     try:
-        with open("final_test_metrics.json") as f:
+        with open(APP_DIR / "final_test_metrics.json") as f:
             return json.load(f)
     except FileNotFoundError:
         return None
