@@ -1,0 +1,175 @@
+{
+  "numeric_cols": [
+    "loan_amount",
+    "term",
+    "property_value",
+    "income",
+    "Credit_Score",
+    "LTV",
+    "dtir1"
+  ],
+  "ordinal_cols": [
+    "age",
+    "total_units"
+  ],
+  "ordinal_categories": {
+    "age": [
+      "<25",
+      "25-34",
+      "35-44",
+      "45-54",
+      "55-64",
+      "65-74",
+      ">74"
+    ],
+    "total_units": [
+      "1U",
+      "2U",
+      "3U",
+      "4U"
+    ]
+  },
+  "nominal_cols": [
+    "loan_limit",
+    "Gender",
+    "approv_in_adv",
+    "loan_type",
+    "loan_purpose",
+    "Credit_Worthiness",
+    "open_credit",
+    "business_or_commercial",
+    "Neg_ammortization",
+    "interest_only",
+    "lump_sum_payment",
+    "construction_type",
+    "occupancy_type",
+    "Secured_by",
+    "co-applicant_credit_type",
+    "submission_of_application",
+    "Region",
+    "Security_Type"
+  ],
+  "nominal_categories": {
+    "loan_limit": [
+      "cf",
+      "ncf"
+    ],
+    "Gender": [
+      "Female",
+      "Joint",
+      "Male",
+      "Sex Not Available"
+    ],
+    "approv_in_adv": [
+      "nopre",
+      "pre"
+    ],
+    "loan_type": [
+      "type1",
+      "type2",
+      "type3"
+    ],
+    "loan_purpose": [
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+    ],
+    "Credit_Worthiness": [
+      "l1",
+      "l2"
+    ],
+    "open_credit": [
+      "nopc",
+      "opc"
+    ],
+    "business_or_commercial": [
+      "b/c",
+      "nob/c"
+    ],
+    "Neg_ammortization": [
+      "neg_amm",
+      "not_neg"
+    ],
+    "interest_only": [
+      "int_only",
+      "not_int"
+    ],
+    "lump_sum_payment": [
+      "lpsm",
+      "not_lpsm"
+    ],
+    "construction_type": [
+      "mh",
+      "sb"
+    ],
+    "occupancy_type": [
+      "ir",
+      "pr",
+      "sr"
+    ],
+    "Secured_by": [
+      "home",
+      "land"
+    ],
+    "co-applicant_credit_type": [
+      "CIB",
+      "EXP"
+    ],
+    "submission_of_application": [
+      "not_inst",
+      "to_inst"
+    ],
+    "Region": [
+      "North",
+      "North-East",
+      "central",
+      "south"
+    ],
+    "Security_Type": [
+      "Indriect",
+      "direct"
+    ]
+  },
+  "numeric_ranges": {
+    "loan_amount": {
+      "min": 16500.0,
+      "max": 3346500.0,
+      "median": 296500.0
+    },
+    "term": {
+      "min": 96.0,
+      "max": 360.0,
+      "median": 360.0
+    },
+    "property_value": {
+      "min": 8000.0,
+      "max": 16508000.0,
+      "median": 418000.0
+    },
+    "income": {
+      "min": 0.0,
+      "max": 578580.0,
+      "median": 5760.0
+    },
+    "Credit_Score": {
+      "min": 500.0,
+      "max": 900.0,
+      "median": 699.0
+    },
+    "LTV": {
+      "min": 2.072942643,
+      "max": 7831.25,
+      "median": 75.12254902
+    },
+    "dtir1": {
+      "min": 5.0,
+      "max": 61.0,
+      "median": 39.0
+    }
+  },
+  "excluded_features": [
+    "credit_type"
+  ],
+  "exclusion_rationale": "credit_type_EQUI showed near-perfect association with default (Section 8.1), assessed as a likely data-validity artefact rather than a generalisable credit-risk signal; excluded from the deployed model as a precaution."
+}

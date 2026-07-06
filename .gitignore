@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cruft
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dataset — downloaded via kagglehub / placed locally, not committed
+Loan_Default.csv
+
+# Legacy pickled artifacts
+*.pkl
+
+# Generated artifacts in the notebook folder (canonical copies live in app/)
+notebook/*.joblib
+notebook/xgb_model.json
+notebook/input_schema.json
+notebook/final_test_metrics.json
+
+# Dissertation report is submitted separately, not part of the code repo
+report/
+
+# OS noise
+Thumbs.db
+.DS_Store
