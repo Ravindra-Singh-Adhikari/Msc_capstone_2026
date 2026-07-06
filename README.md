@@ -5,6 +5,8 @@ system: a fully reproducible analysis notebook, a leakage-free scikit-learn /
 XGBoost training pipeline, and a Streamlit web app that serves the exact model
 the notebook produces.
 
+**Live demo:** https://loan-default-app2026.streamlit.app
+
 - **Dataset:** [Kaggle Loan Default Dataset](https://www.kaggle.com/datasets/yasserh/loan-default-dataset)
   (`yasserh/loan-default-dataset`, 148,670 records, 34 features)
 - **Task:** binary classification — `Status = 1` (default, 24.6%) vs `Status = 0` (non-default)
